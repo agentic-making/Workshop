@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agentic Making — CHI 2027 Workshop</title>
+  <meta name="description" content="Agentic Making: Rethinking Human–AI Collaboration in Physical Creation. A CHI 2027 workshop in Pittsburgh, PA, on how makers and AI agents connect design, physical action, and validation.">
+  <meta property="og:title" content="Agentic Making — CHI 2027 Workshop">
+  <meta property="og:description" content="Rethinking Human–AI Collaboration in Physical Creation. CHI 2027, Pittsburgh, PA.">
+  <meta property="og:image" content="https://agentic-making.github.io/Workshop/assets/og-image.jpg">
+  <meta property="og:url" content="https://agentic-making.github.io/Workshop/">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#about">Skip to content</a>
+
+  <header class="nav" id="top">
+    <a class="nav__brand" href="#top" aria-label="Agentic Making, back to top">
+      <img src="assets/favicon.svg" alt="" width="28" height="28">
+      <span>Agentic Making</span>
+    </a>
+    <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav__links" id="nav-links" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#themes">Themes</a>
+      <a href="#program">Program</a>
+      <a href="#keynotes">Keynotes</a>
+      <a href="#organizers">Organizers</a>
+      <a class="nav__cta" href="#participate">Call for Participation</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ───────────── Hero ───────────── -->
+    <section class="hero">
+      <p class="hero__venue"><span>A workshop at</span> <a class="chi-badge" href="https://chi2027.acm.org/" target="_blank" rel="noopener"><img src="assets/chi2027-logo.svg" alt="ACM CHI 2027, May 10–14, Pittsburgh" width="1280" height="520"></a></p>
+      <div class="hero__mark">
+        <img src="assets/hero-am.jpg" alt="" width="2400" height="1600" fetchpriority="high">
+        <h1 class="hero__title">Agentic Making</h1>
+      </div>
+      <p class="hero__subtitle">Rethinking Human–AI Collaboration in Physical Creation</p>
+      <ul class="chips" aria-label="Workshop details">
+        <li><svg class="chip__icon chip__icon--magenta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>May 10–14, 2027</li>
+        <li><svg class="chip__icon chip__icon--cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.5s-7-6.2-7-11.5a7 7 0 0 1 14 0c0 5.300-7 11.500-7 11.500z"/><circle cx="12" cy="10" r="2.6"/></svg>Pittsburgh, PA, USA</li>
+        <li><svg class="chip__icon chip__icon--violet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.800"/><path d="M12 7v5l3.300 2"/></svg>In person · two 90-minute sessions</li>
+      </ul>
+    </section>
+
+    <!-- ───────────── About ───────────── -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <p class="eyebrow">Overview</p>
+        <h2>About the Workshop</h2>
+        <div class="about">
+          <div class="about__text">
+            <p class="lead">AI already supports digital creative work such as programming, web design, and presentation authoring. Extending that assistance to <em>physical</em> creation is harder: it means coordinating design decisions, material manipulation, and repeated checks on whether an artifact works as intended.</p>
+            <p>We use <strong class="glow-text">agentic making</strong> to describe physical creation in which people collaborate with AI agents that retain task context, propose or coordinate actions, and revise plans using human input and feedback from design evaluations or physical outcomes.</p>
+            <p>This workshop brings together researchers, makers, designers, and engineers to investigate how agents can articulate physical constraints, interpret workspace conditions, and coordinate actions and iterations while preserving maker control. We consider collaboration throughout making, from intent formulation and design to planning, physical creation, testing, and refinement.</p>
+          </div>
+          <aside class="about__aside">
+            <h3>What we will do</h3>
+            <ol class="steps">
+              <li><strong>Gallery &amp; demos.</strong> Project sheets, portable artifacts, and short demonstrations from accepted contributors.</li>
+              <li><strong>Rotating discussions.</strong> Small groups move between prompts drawn from submitted questions.</li>
+              <li><strong>Invited keynotes.</strong> Two perspectives on agents for digital design and physical AI.</li>
+              <li><strong>Workflow prototyping.</strong> Groups build a mock-up and role-play a maker–agent workflow, including a failure and recovery.</li>
+            </ol>
+          </aside>
+        </div>
+
+        <figure class="figure">
+          <img src="assets/figure1.webp" alt="Ten photographs of HCI research systems, labelled a to j: accessible 3D modeling, AI-supported assistive devices, AR-coordinated robotic fabrication, AI-augmented everyday tools, a robotic gripper with liquid sensing, vibration-sensing plywood, circuit writing on walls, electronic textiles, reconfigurable circuit prototyping, and tool-use recognition." width="2400" height="675" loading="lazy">
+          <figcaption>Representative HCI approaches that provide foundations for agentic making. <b>AI-assisted design and prototyping:</b> (a) accessible 3D modeling for blind and low-vision programmers, (b) AI-supported creation of assistive devices. <b>Human–machine coordination:</b> (c) AR interfaces coordinating digital design and robotic fabrication, (d) everyday tools augmented with AI and robotic movement. <b>Fabricated interfaces and techniques:</b> (f) vibration sensing in plywood, (g) circuit writing on vertical surfaces, (h) electronic fibers woven into textiles, (i) reconfigurable circuit prototyping. <b>Physical context sensing:</b> (e) liquid identification with a robotic gripper, (j) recognition of tool use in a making environment.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ───────────── Themes ───────────── -->
+    <section class="section section--alt" id="themes">
+      <div class="wrap">
+        <p class="eyebrow">Opportunities &amp; Research Questions</p>
+        <h2>Workshop Themes</h2>
+        <p class="section__intro">Four themes follow the path from an idea to a tested artifact. Each comes with questions we want the room to argue about.</p>
+
+        <div class="themes">
+          <article class="theme theme--magenta">
+            <span class="theme__num">01</span>
+            <h3>Maker–Agent Co-Design under Physical Constraints</h3>
+            <p>How AI agents help makers translate intentions into feasible designs that account for functional requirements, material properties, and machine capabilities, so that makers with different abilities can express intent, assess feasibility, and refine alternatives.</p>
+            <h4>Research questions</h4>
+            <ul>
+              <li>How can agents incorporate physical constraints into design generation and communicate trade-offs between intended outcomes and fabrication feasibility?</li>
+              <li>How should design interfaces and feedback accommodate makers’ abilities and experience, reducing effort while preserving their ability to inspect and revise proposals?</li>
+            </ul>
+          </article>
+
+          <article class="theme theme--cyan">
+            <span class="theme__num">02</span>
+            <h3>Grounding Agent Plans through Physical Context Sensing</h3>
+            <p>Sensing relates agent plans to workspace configurations, material conditions, equipment status, and maker activities. We examine how agents interpret these observations alongside maker knowledge to identify constraints that digital models alone may not capture.</p>
+            <h4>Research questions</h4>
+            <ul>
+              <li>How can sensed context inform resource selection and planning while communicating uncertainty and identifying when more measurements or maker verification are needed?</li>
+              <li>What information should agents collect and retain to track relevant changes while respecting the consent and privacy of people sharing the workspace?</li>
+            </ul>
+          </article>
+
+          <article class="theme theme--violet">
+            <span class="theme__num">03</span>
+            <h3>Safe and Accountable Delegation of Physical Actions</h3>
+            <p>By connecting sensing with action, physical AI could assist or automate fabrication, assembly, and material manipulation. We examine safeguards and responsibilities that preserve makers’ authority to inspect, authorize, interrupt, or redirect actions.</p>
+            <h4>Research questions</h4>
+            <ul>
+              <li>When should agents guide manual work, execute physical actions, or request the maker’s judgment or approval?</li>
+              <li>How can interfaces support interruption, failure investigation, and accountability among makers and equipment operators?</li>
+            </ul>
+          </article>
+
+          <article class="theme theme--blue">
+            <span class="theme__num">04</span>
+            <h3>Agent Coordination across Tasks, Machines, and Iterations</h3>
+            <p>Maintaining task context across handoffs and attempts could help agents coordinate interdependent activities among makers, machines, and design tools as an artifact evolves, adjusting the physical process or sending revisions back to the digital design.</p>
+            <h4>Research questions</h4>
+            <ul>
+              <li>How can agents coordinate task dependencies and handoffs while accommodating human interventions and changing physical conditions?</li>
+              <li>How should makers and agents use test results and prior attempts to decide whether to adjust a physical process, revise a digital design, or run another experiment?</li>
+            </ul>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ───────────── Program ───────────── -->
+    <section class="section" id="program">
+      <div class="wrap">
+        <p class="eyebrow">Agenda</p>
+        <h2>Workshop Program</h2>
+        <p class="section__intro">Two consecutive 90-minute in-person sessions, separated by the conference break. Clock times will be posted once CHI releases the workshop schedule.</p>
+
+        <div class="program">
+          <div class="session">
+            <header class="session__head">
+              <span class="session__tag">Session 1</span>
+              <span class="session__len">90 min</span>
+            </header>
+            <ol class="timeline">
+              <li>
+                <div class="timeline__time"><b>0:00</b><span>10 min</span></div>
+                <div class="timeline__body">
+                  <h3>Opening and Introductions</h3>
+                  <p>Workshop goals, a working definition of agentic making, the themes, and the program. Organizers briefly introduce their backgrounds and interests.</p>
+                </div>
+              </li>
+              <li>
+                <div class="timeline__time"><b>0:10</b><span>40 min</span></div>
+                <div class="timeline__body">
+                  <h3>Contribution Gallery and Demonstrations</h3>
+                  <p>Accepted participants share illustrated project sheets, portable artifacts, or short demonstrations in parallel. Half host for 18 minutes while the others explore, then roles swap. Attendees without submissions share experiences, examine artifacts, and add questions for discussion.</p>
+                </div>
+              </li>
+              <li>
+                <div class="timeline__time"><b>0:50</b><span>40 min</span></div>
+                <div class="timeline__body">
+                  <h3>Rotating Discussions</h3>
+                  <p>Five groups of five to seven discuss five prompts clustered from submitted questions: the four themes plus a cross-cutting question on safety and accountability. Three ten-minute rounds; facilitators stay with each prompt to carry the thread forward.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <div class="break" role="note"><span>Conference break</span></div>
+
+          <div class="session">
+            <header class="session__head">
+              <span class="session__tag">Session 2</span>
+              <span class="session__len">90 min</span>
+            </header>
+            <ol class="timeline">
+              <li>
+                <div class="timeline__time"><b>0:00</b><span>30 min</span></div>
+                <div class="timeline__body">
+                  <h3>Invited Keynotes</h3>
+                  <p>Two speakers each give a ten-minute talk followed by five minutes of questions. Their examples and open challenges feed the group activity that follows.</p>
+                </div>
+              </li>
+              <li>
+                <div class="timeline__time"><b>0:30</b><span>45 min</span></div>
+                <div class="timeline__body">
+                  <h3>Collaborative Workflow Prototyping</h3>
+                  <p>Five facilitated groups pick a contribution or a prepared scenario, such as making a fitted sensor enclosure or assembling an interactive textile. With paper, cardboard, connectors, and sample parts, they build a mock-up, sketch the maker–agent workflow, and role-play it as makers, agents, equipment, and observers. Facilitators then introduce a change, such as an unavailable machine or a failed fit test.</p>
+                </div>
+              </li>
+              <li>
+                <div class="timeline__time"><b>1:15</b><span>15 min</span></div>
+                <div class="timeline__body">
+                  <h3>Collective Synthesis</h3>
+                  <p>Each group has two minutes to share its workflow, a consequential handoff or failure, and its research questions. We close by comparing approaches and discussing future collaborations.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── Keynotes ───────────── -->
+    <section class="section section--alt" id="keynotes">
+      <div class="wrap">
+        <p class="eyebrow">Invited Talks</p>
+        <h2>Keynote Speakers</h2>
+        <p class="section__intro">Two keynotes with complementary perspectives: agents for digital design, and physical AI for collaborative making.</p>
+        <div class="keynotes">
+          <article class="person person--wide" data-photo="assets/keynotes/ramani.jpg.webp">
+            <div class="person__photo" aria-hidden="true">KR</div>
+            <div>
+              <h3>Prof. Karthik Ramani</h3>
+              <p class="person__aff">Purdue University</p>
+              <p class="person__note">Talk title to be announced.</p>
+            </div>
+          </article>
+          <article class="person person--wide person--tba">
+            <div class="person__photo" aria-hidden="true">?</div>
+            <div>
+              <span class="badge badge--muted">To be announced</span>
+              <h3>Second keynote</h3>
+              <p class="person__aff">Speaker to be announced</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── Organizers ───────────── -->
+    <section class="section" id="organizers">
+      <div class="wrap">
+        <p class="eyebrow">People</p>
+        <h2>Organizers</h2>
+        <div class="people">
+          <article class="person" data-photo="assets/organizers/liang-he.jpg">
+            <div class="person__photo" aria-hidden="true">LH</div>
+            <h3><a href="https://www.lianghe.me/" target="_blank" rel="noopener">Liang He</a></h3>
+            <p class="person__aff">University of Texas at Dallas</p>
+            <p class="person__bio">Directs the <a href="https://www.de4m.xyz/" target="_blank" rel="noopener">Design &amp; Engineering for Making (DE4M) Lab</a>. Computational design and fabrication tools, AI-assisted 3D modeling, and AI-supported assistive technology making.</p>
+          </article>
+          <article class="person" data-photo="assets/organizers/yang-zhang.jpg">
+            <div class="person__photo" aria-hidden="true">YZ</div>
+            <h3><a href="https://yangzhang.dev/" target="_blank" rel="noopener">Yang Zhang</a></h3>
+            <p class="person__aff">University of California, Los Angeles</p>
+            <p class="person__bio">Sensing research connecting digital interfaces with physical devices, robotic circuit fabrication, and agentic systems that understand users’ needs in physical environments.</p>
+          </article>
+          <article class="person" data-photo="assets/organizers/te-yen-wu.jpg">
+            <div class="person__photo" aria-hidden="true">TW</div>
+            <h3><a href="https://teyenwu.com/" target="_blank" rel="noopener">Te-Yen Wu</a></h3>
+            <p class="person__aff">Florida State University</p>
+            <p class="person__bio">Directs the <a href="https://www.cs.fsu.edu/~twu/makex/index.html" target="_blank" rel="noopener">MakeX Lab</a>. Integrates sensing into physical materials and develops reconfigurable tools for electronics prototyping.</p>
+          </article>
+          <article class="person" data-photo="assets/organizers/rong-hao-liang.jpg">
+            <div class="person__photo" aria-hidden="true">RL</div>
+            <h3><a href="https://howieliang.github.io/" target="_blank" rel="noopener">Rong-Hao Liang</a></h3>
+            <p class="person__aff">Eindhoven University of Technology</p>
+            <p class="person__bio">Combines embedded systems, interaction design, and machine learning in tangible interfaces that identify physical configurations and support reconfigurable circuit prototyping.</p>
+          </article>
+          <article class="person" data-photo="assets/organizers/cady-tianyu-xu.jpg">
+            <div class="person__photo" aria-hidden="true">CX</div>
+            <h3><a href="https://cadyxu.com/" target="_blank" rel="noopener">Cady Tianyu Xu</a></h3>
+            <p class="person__aff">Google DeepMind</p>
+            <p class="person__bio">Works on language model systems and recursive self-improvement, with experience in perception and multimodal models for XR and user controls for model personalization.</p>
+          </article>
+          <article class="person" data-photo="assets/organizers/yiyue-luo.jpg">
+            <div class="person__photo" aria-hidden="true">YL</div>
+            <h3><a href="https://yyueluo.com/" target="_blank" rel="noopener">Yiyue Luo</a></h3>
+            <p class="person__aff">University of Washington</p>
+            <p class="person__bio">Leads the <a href="https://wearableintelligencelab.github.io/group_website/index.html" target="_blank" rel="noopener">Wearable Intelligence Lab</a>. Connects fabrication and machine learning through wearable and robotic interfaces, including knitted actuators with integrated sensing.</p>
+          </article>
+          <article class="person" data-photo="assets/organizers/tingyu-cheng.jpg">
+            <div class="person__photo" aria-hidden="true">TC</div>
+            <h3><a href="https://tingyucheng.com/" target="_blank" rel="noopener">Tingyu Cheng</a></h3>
+            <p class="person__aff">University of Notre Dame</p>
+            <p class="person__bio">Sustainable computing and interactive materials, from circuit fabrication on everyday surfaces to AI-based assessment of electronics’ environmental impacts.</p>
+          </article>
+          <article class="person" data-photo="assets/organizers/stefania-druga.jpg">
+            <div class="person__photo" aria-hidden="true">SD</div>
+            <h3><a href="https://stefania11.github.io/" target="_blank" rel="noopener">Stefania Druga</a></h3>
+            <p class="person__aff">Sakana AI</p>
+            <p class="person__bio">Studies memory systems for research agents. Earlier work examines AI support for children’s creative coding and AI assistance in family coding activities.</p>
+          </article>
+          <article class="person" data-photo="assets/organizers/alexandra-ion.jpg">
+            <div class="person__photo" aria-hidden="true">AI</div>
+            <h3><a href="https://alexandraion.com/" target="_blank" rel="noopener">Alexandra Ion</a></h3>
+            <p class="person__aff">Carnegie Mellon University</p>
+            <p class="person__bio">Directs the <a href="https://interactive-structures.org/" target="_blank" rel="noopener">Interactive Structures Lab</a>. Combines computational design, fabrication, and robotics, including everyday objects augmented with AI and robotic movement.</p>
+          </article>
+          <article class="person" data-photo="assets/organizers/huaishu-peng.jpg">
+            <div class="person__photo" aria-hidden="true">HP</div>
+            <h3><a href="https://www.huaishu.me/" target="_blank" rel="noopener">Huaishu Peng</a></h3>
+            <p class="person__aff">University of Maryland, College Park</p>
+            <p class="person__bio">Directs the <a href="https://smartlab.cs.umd.edu/" target="_blank" rel="noopener">Small Artifacts Lab</a>. Interactive fabrication connecting digital modeling with incremental printing, shared robotic workspaces, and reusable electronics prototyping.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── Participate ───────────── -->
+    <section class="section section--alt" id="participate">
+      <div class="wrap">
+        <p class="eyebrow">Call for Participation</p>
+        <h2>Join us at CHI 2027</h2>
+        <div class="cfp">
+          <div class="cfp__text">
+            <p class="lead">We welcome researchers, makers, designers, and engineers working in fabrication, sensing, physical computing, design, robotics, and AI.</p>
+            <p>Submit a <strong class="glow-text">non-anonymized 2–4-page position paper</strong> in the ACM CHI Extended Abstracts format, as a PDF. Your paper should describe relevant systems, prototypes, practices, design perspectives, or challenges, explain how they relate to agentic making, and include <strong class="glow-text">one or two discussion questions</strong>.</p>
+            <p>Ongoing work, unfinished projects, failures, and critical perspectives are all welcome. Portable artifacts and captioned demonstration videos are optional but highly encouraged; printed project sheets can stand in for a live demo.</p>
+            <h3>Review and selection</h3>
+            <p>Two organizers without conflicts of interest review each submission for relevance, clarity, and discussion value. We look for a mix of disciplines, practices, and career stages, and will feature up to 16 contributions.</p>
+            <h3>Attendance</h3>
+            <p>We expect 30–35 attendees, including organizers, speakers, and contributors. Accepted contributors receive priority; other conference attendees may join as space permits.</p>
+            <h3>After the workshop</h3>
+            <p>With contributors’ permission, accepted contributions, speaker slides, annotated workflows, and discussion summaries will be published on this website as non-archival resources. We will support optional arXiv submissions of accepted manuscripts and link the preprints here, share outcomes in a report or blog post, and open an opt-in community channel for continued exchange.</p>
+          </div>
+
+          <aside class="cfp__card">
+            <h3>Key details</h3>
+            <dl>
+              <div><dt>Submission deadline</dt><dd>February 11, 2027 <small>Anywhere on Earth</small></dd></div>
+              <div><dt>Notification</dt><dd>February 25, 2027</dd></div>
+              <div><dt>Length</dt><dd>2–4 pages, non-anonymized</dd></div>
+              <div><dt>Format</dt><dd>ACM CHI Extended Abstracts, PDF</dd></div>
+              <div><dt>Workshop</dt><dd>In person at CHI 2027, Pittsburgh, PA</dd></div>
+            </dl>
+            <!-- When the submission form is ready: replace the <span> below with
+                 <a class="btn btn--solid btn--block" href="FORM_URL" target="_blank" rel="noopener">Submit a position paper</a> -->
+            <span class="btn btn--solid btn--block btn--disabled" aria-disabled="true">Submission form opening soon</span>
+            <p class="cfp__contact">Questions? <a href="mailto:agenticmaking@gmail.com">agenticmaking@gmail.com</a></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <div>
+        <p class="footer__title">Agentic Making</p>
+        <p>Workshop at the 2027 CHI Conference on Human Factors in Computing Systems<br>May 10–14, 2027 · Pittsburgh, PA, USA</p>
+      </div>
+      <p class="footer__ack">Supported by NSF Grants IIS-2228982, 2517353, and 2443190.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
