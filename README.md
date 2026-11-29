@@ -24,4 +24,12 @@ A static, single-page site. There is no build step: open `index.html` in a brows
 
 ## Publishing on GitHub Pages
 
-The proposal lists the site address as `https://agentic-making.github.io/Workshop/`. To publish there, put the contents of this folder at the root of a repository named `Workshop` under the `agentic-making` GitHub organization, then enable Pages for the `main` branch in the repository settings.
+The site is live at `https://agentic-making.github.io/Workshop/`, served from the `gh-pages` branch of `agentic-making/Workshop`. This folder is the git repository. To publish changes:
+
+```
+git add -A
+git commit -m "Describe the change"
+git push origin main main:gh-pages
+```
+
+The last command updates both branches; the site refreshes about a minute later. The `pdf/` folder is listed in `.gitignore`, so the proposal is not published.
