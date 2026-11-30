@@ -213,7 +213,9 @@ h2 { font-family: var(--font-serif); font-size: clamp(30px, 4.4vw, 46px); font-w
 .person h3 { font-size: 18.5px; font-weight: 500; }
 .person h3 a { color: inherit; text-decoration: none; transition: color 0.2s, text-shadow 0.2s; }
 .person h3 a:hover, .person h3 a:focus-visible { color: var(--cyan); text-shadow: 0 0 14px rgba(47, 230, 255, 0.55); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.person__role { color: var(--text); font-size: 13.5px; margin: 5px 0 0; line-height: 1.4; }
 .person__aff { color: var(--cyan); font-size: 13.5px; margin: 4px 0 10px; line-height: 1.4; }
+.person__role + .person__aff { margin-top: 1px; }
 .person__bio { font-size: 12.5px; line-height: 1.55; color: var(--muted); text-align: center; }
 .person__bio a { color: var(--text); text-decoration: underline; text-decoration-color: rgba(47, 230, 255, 0.55); text-underline-offset: 3px; transition: color 0.2s; }
 .person__bio a:hover, .person__bio a:focus-visible { color: var(--cyan); }
