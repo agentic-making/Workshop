@@ -83,7 +83,7 @@ small { color: var(--muted); font-size: 0.8em; }
 .chi-badge { display: block; padding: 6px 12px; border-radius: 12px; background: #f6f3fc; box-shadow: 0 0 18px rgba(164, 91, 255, 0.45); transition: box-shadow 0.2s; }
 .chi-badge:hover { box-shadow: 0 0 26px rgba(47, 230, 255, 0.6); }
 .chi-badge img { height: 46px; width: auto; }
-.hero__mark { display: grid; place-items: center; width: min(800px, 100%); margin: -52px auto -128px; }
+.hero__mark { display: grid; place-items: center; width: min(800px, 100%); margin: -52px auto -168px; }
 .hero__mark > * { grid-area: 1 / 1; }
 .hero__mark img {
   width: 100%;
