@@ -297,3 +297,13 @@ h2 { font-family: var(--font-serif); font-size: clamp(30px, 4.4vw, 46px); font-w
 #organizers .person__role { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; color: #c3b2ff; margin-top: 8px; }
 #organizers .person__aff { color: var(--white); font-weight: 500; margin: 4px 0 0; }
 #organizers .person__bio { margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(214, 196, 255, 0.16); }
+
+/* Call for participation: the four parts of a submission */
+.parts { list-style: none; margin: 14px 0 6px; padding: 0; display: grid; gap: 10px; }
+.parts li { display: grid; grid-template-columns: 84px 1fr; gap: 14px; align-items: start; padding: 12px 14px; border: 1px solid rgba(214, 196, 255, 0.18); border-radius: 12px; background: rgba(255, 255, 255, 0.04); }
+.parts li p { margin: 0; }
+.parts__tag { margin-top: 3px; text-align: center; font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; padding: 3px 0; border-radius: 999px; color: var(--magenta); border: 1px solid rgba(255, 63, 216, 0.6); }
+.parts li.parts__optional { border-style: dashed; border-color: rgba(47, 230, 255, 0.45); background: rgba(47, 230, 255, 0.05); }
+.parts__optional .parts__tag { color: var(--cyan); border-color: var(--cyan); box-shadow: 0 0 10px rgba(47, 230, 255, 0.35); }
+.parts__optional strong { color: var(--cyan); }
+@media (max-width: 560px) { .parts li { grid-template-columns: 1fr; gap: 8px; } .parts__tag { justify-self: start; padding: 3px 10px; } }
