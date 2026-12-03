@@ -216,6 +216,7 @@ h2 { font-family: var(--font-serif); font-size: clamp(30px, 4.4vw, 46px); font-w
 .person__role { color: var(--text); font-size: 13.5px; margin: 5px 0 0; line-height: 1.4; }
 .person__aff { color: var(--cyan); font-size: 13.5px; margin: 4px 0 10px; line-height: 1.4; }
 .person__role + .person__aff { margin-top: 1px; }
+#organizers .person__aff { color: var(--text); }
 .person__bio { font-size: 12.5px; line-height: 1.55; color: var(--muted); text-align: center; }
 .person__bio a { color: var(--cyan); text-decoration: none; transition: text-shadow 0.2s; }
 .person__bio a:hover, .person__bio a:focus-visible { text-shadow: 0 0 12px rgba(47, 230, 255, 0.75); }
